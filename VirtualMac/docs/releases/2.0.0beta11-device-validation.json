@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "displayVersion": "2.0.0beta11",
+  "packageVersion": "1011",
+  "packageSHA256": "70e5a699a8a93187dfc8f3437ded581aa2a8143c583365bc6e82375b149c28a4",
+  "observedUTC": "2026-12-09T14:27:09.843256+00:00",
+  "host": {
+    "model": "iPad14,6",
+    "chip": "M2",
+    "OSVersion": "16.1.1",
+    "OSBuild": "20B101"
+  },
+  "testedGuest": {
+    "version": "27.3",
+    "build": "26C5056a",
+    "existingGuestUsed": true,
+    "otherGuestVersionsTestedThisRound": false
+  },
+  "installation": {
+    "installedOnPhysicalIPad": true,
+    "allPayloadFilesVerified": 435,
+    "normalGuestShutdownAndCompleteBackendExit": true,
+    "sameGuestColdStarted": true,
+    "freshBootSession": true,
+    "guestIdentityAndConfigurationPreserved": true,
+    "actualPreviousPayloadRollbackSaved": true,
+    "stoppedCOWDiskAndAuxiliaryRollbackVerified": true,
+    "hostSystemFilesModified": false
+  },
+  "runtime": {
+    "completeMacOS27RuntimeIncluded": true,
+    "manifestSHA256": "b04de82cc7399eb8479b6118479f720cfd923f9c875e4c48353bec1ac0a2d805",
+    "entriesVerified": 162,
+    "frontendCodeSectionsPreserved": true,
+    "frontendEntitlementsPreserved": true,
+    "montereyAndInstallHelpersPreserved": true
+  },
+  "desktop": {
+    "cpuCount": 8,
+    "pixels": [
+      2732,
+      2048
+    ],
+    "configuredRefreshHz": 120,
+    "asleep": false,
+    "reduceTransparency": false,
+    "privateTexturesAndCoalescedSubmitActive": true,
+    "privateAndBatchMarkersPresent": true,
+    "protectedSevenComponentsByteIdentical": true,
+    "actualDragFPSMeasuredThisRound": false,
+    "rotationAndFourEdgePointerCapturePreviouslyUserAccepted": true,
+    "rotationAndPhysicalTrackpadRetestedThisRound": false
+  },
+  "metal": {
+    "devicePresent": true,
+    "passed": true,
+    "checks": [
+      {
+        "format": 80,
+        "passed": true,
+        "storage": "private",
+        "timedOut": false,
+        "commandStatus": 4,
+        "errorDomain": "",
+        "colorReadbackCorrect": true,
+        "errorCode": 0
+      },
+      {
+        "format": 80,
+        "passed": true,
+        "storage": "IOSurface-shared",
+        "timedOut": false,
+        "commandStatus": 4,
+        "errorDomain": "",
+        "colorReadbackCorrect": true,
+        "errorCode": 0
+      },
+      {
+        "format": 115,
+        "passed": true,
+        "storage": "private",
+        "timedOut": false,
+        "commandStatus": 4,
+        "errorDomain": "",
+        "colorReadbackCorrect": true,
+        "errorCode": 0
+      },
+      {
+        "format": 115,
+        "passed": true,
+        "storage": "IOSurface-shared",
+        "timedOut": false,
+        "commandStatus": 4,
+        "errorDomain": "",
+        "colorReadbackCorrect": true,
+        "errorCode": 0
+      }
+    ],
+    "performanceBenchmark": false,
+    "deviceName": "Apple Paravirtual device",
+    "temporaryValidationProgramRemoved": true,
+    "performanceOrGeekbenchScoreRerun": false
+  },
+  "bluetooth": {
+    "leaseReadyAfterRestart": true,
+    "physicalPairingRetested": false
+  },
+  "wifi": {
+    "twoBandFunctionalRetest": false
+  },
+  "continuity": {
+    "iPhoneMirroringAccepted": false,
+    "AppleWatchApprovalAccepted": false,
+    "HandoffAccepted": false,
+    "SidecarAccepted": false,
+    "experimentalIdentityModulesIncluded": false
+  },
+  "credentialsMachineIdentifiersAndGuestDisksIncluded": false,
+  "limitations": [
+    "120 Hz is a configured display mode; physical drag FPS was not remeasured.",
+    "Metal color readback is a functional check, not a new GPU benchmark or all-application rendering guarantee.",
+    "Guest desktop/Metal components in the existing guest are preserved; fresh guest provisioning was not retested.",
+    "Continuity end-to-end acceptance remains pending.",
+    "Wi-Fi bands and physical Bluetooth pairing were not retested in this packaging round."
+  ]
+}

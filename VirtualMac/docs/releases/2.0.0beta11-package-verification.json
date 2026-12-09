@@ -1,0 +1,14 @@
+{
+  "filesVerified": 435,
+  "trustBindingsVerified": 214,
+  "runtimeEntriesVerified": 162,
+  "controlShellSyntaxPassed": true,
+  "signaturesVerified": true,
+  "originalFrontendSectionsPreserved": true,
+  "originalFrontendEntitlementsPreserved": true,
+  "originalMontereyAndRestoreHelpersPreserved": true,
+  "radioBrokerAndAudioEndpointPreserved": true,
+  "liveDisplaySessionsIncluded": false,
+  "vmDisksIncluded": false,
+  "credentialsIncluded": false
+}
